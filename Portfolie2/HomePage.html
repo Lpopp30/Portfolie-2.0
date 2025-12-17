@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" charset="utf-8" />
+    <title>Louise Popp-Madsen</title>
+    <link href="StyleSheet1.css" rel="stylesheet" />
+</head>
+<body>
+    <div id="topnav1" class="topnav">
+
+        <a class="active" href="HomePage.html">Home</a>
+        <div class="dropdown">
+            <a href="Projekter.html">Projekter</a>
+            <div class="dropdown-content">
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+                <a href="#">Link 3</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="AndenErfaring.html">Anden Erfaring</a>
+            <div class="dropdown-content">
+                <a href="AndenErfaring.html#ArbejdeErfaring">Arbejds Erfaring</a>
+                <a href="AndenErfaring.html#TimeLine">Skole Tidslinje</a>
+
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="InfoMig.html">Info Om Mig</a>
+            <div class="dropdown-content">
+                <a href="InfoMig.html#KoncurenceSvom">Koncurence Svømmer</a>
+                <a href="InfoMig.html#Gymnast">Gymnast</a>
+            </div>
+        </div>
+        <div class="Menu" onclick="myFunction(this)">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>
+    </div>
+
+
+    <div class="OldCV">
+        <iframe src="https://lpopp30.github.io/Portfolie_Hjemmeside/" title="CV Hjemmeside"></iframe>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="Script.js"></script>
+    <script>listener(topnav1)</script>
+</body>
+</html>
